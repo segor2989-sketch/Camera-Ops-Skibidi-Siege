@@ -1,0 +1,6 @@
+{
+  "name": "Camera Ops: Skibidi Siege",
+  "description": "3D third-person action shooter where Cameramen defend an urban plaza against waves of Skibidi Toilets with upgrades, weapons, allies, and boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
